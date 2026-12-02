@@ -80,8 +80,10 @@ SPECIES ........ HOMO SAPIENS (LIVING ON THE BEAUTIFUL EARTH)
 
 <div align="center">
 
-<img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Total contributions, including private work" />
+
 <img height="180" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+<img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" />
 
 <img src="https://streak-stats.demolab.com/?user=abid112&background=000000&ring=fcbc3c&fire=e52521&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=fcbc3c&sideLabels=5c94fc&dates=aaaaaa&border=fc9838&stroke=fc9838&border_radius=0" alt="GitHub streak" />
 
