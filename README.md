@@ -90,8 +90,8 @@ SPECIES ........ HOMO SAPIENS (LIVING ON THE BEAUTIFUL EARTH)
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abid112/abid112/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/abid112/abid112/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abid112/abid112/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/abid112/abid112/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" width="100%" />
 </picture>
 
 </div>
