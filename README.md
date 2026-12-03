@@ -85,10 +85,6 @@ SPECIES ........ HOMO SAPIENS (LIVING ON THE BEAUTIFUL EARTH)
 <img height="180" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
 <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed languages" />
 
-<img src="https://streak-stats.demolab.com/?user=abid112&background=000000&ring=fcbc3c&fire=e52521&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=fcbc3c&sideLabels=5c94fc&dates=aaaaaa&border=fc9838&stroke=fc9838&border_radius=0" alt="GitHub streak" />
-
-<br />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abid112/abid112/output/pacman-contribution-graph-dark.svg" />
   <img src="https://raw.githubusercontent.com/abid112/abid112/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" width="100%" />
